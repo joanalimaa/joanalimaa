@@ -7,7 +7,7 @@
 - 🐍  I'm currently learning Python more focused on Data Science
 - 🍎  I'm also an alumni @ Apple Developer Academy UFPE
 
-### 📈 My stats 
+<!---### 📈 My stats 
 -------------------
 ![Joana's GitHub stats](https://github-readme-stats.vercel.app/api?username=joanalimaa&show_icons=true&theme=dracula)
 <!---[![Joana's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=joanalimaa&layout=compact)](https://github.com//github-readme-stats)--->
